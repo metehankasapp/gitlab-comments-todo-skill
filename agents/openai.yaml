@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitLab Comments Todo"
+  short_description: "Pull GitLab MR comments into todo.md"
+  default_prompt: "Fetch GitLab MR comments and write actionable issues into todo.md"
